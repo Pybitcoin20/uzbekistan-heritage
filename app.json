@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Uzbekistan Heritage",
+    "slug": "uz-heritage",
+    "version": "1.0.0",
+    "sdkVersion": "51.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android"],
+    "userInterfaceStyle": "dark"
+  }
+}

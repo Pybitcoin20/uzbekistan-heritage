@@ -1,0 +1,15 @@
+{
+  "name": "Uzbekistan Heritage & Travel Guide",
+  "short_name": "UZ Heritage",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0047AB",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='192' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%230047AB'/%3E%3Cpath d='M52 120c18 16 70 18 88-6' stroke='%23D4AF37' stroke-width='12' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='80' cy='76' r='16' fill='%23F2F2F2'/%3E%3Ccircle cx='112' cy='76' r='16' fill='%23F2F2F2'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
